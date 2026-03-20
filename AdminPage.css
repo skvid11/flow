@@ -1,0 +1,186 @@
+.admin-page { max-width: 900px; }
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.stat-card { text-align: center; padding: 24px; }
+.stat-value { font-size: 36px; font-weight: 800; font-family: 'Syne', sans-serif; }
+.stat-label { font-size: 13px; color: var(--text-muted); margin-top: 6px; }
+
+/* Chart */
+.admin-chart-card { margin-bottom: 20px; padding: 20px; }
+.admin-chart-title { font-size: 14px; font-weight: 600; color: var(--text-secondary); margin-bottom: 16px; }
+
+.admin-bar-chart {
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+  height: 100px;
+}
+
+.admin-bar-col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  height: 100%;
+}
+
+.admin-bar-val { font-size: 11px; color: var(--text-muted); }
+
+.admin-bar-wrap {
+  flex: 1;
+  width: 100%;
+  display: flex;
+  align-items: flex-end;
+  background: var(--bg-hover);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.admin-bar {
+  width: 100%;
+  background: var(--gradient-brand);
+  border-radius: 4px 4px 0 0;
+  transition: height 0.5s ease;
+  min-height: 4px;
+}
+
+.admin-bar-label { font-size: 10px; color: var(--text-muted); }
+
+/* Users */
+.admin-users-card { padding: 0; overflow: hidden; }
+.admin-users-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px;
+  border-bottom: 1px solid var(--border);
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.admin-section-title { font-size: 16px; font-weight: 700; white-space: nowrap; }
+
+.admin-search {
+  max-width: 280px;
+  font-size: 14px;
+  padding: 9px 14px;
+}
+
+.admin-users-list { display: flex; flex-direction: column; }
+
+.admin-user-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--border);
+  gap: 16px;
+  flex-wrap: wrap;
+  transition: background 0.15s;
+}
+.admin-user-row:hover { background: var(--bg-hover); }
+.admin-user-row:last-child { border-bottom: none; }
+
+.admin-user-info { display: flex; align-items: flex-start; gap: 12px; flex: 1; min-width: 200px; }
+
+.admin-user-details { display: flex; flex-direction: column; gap: 3px; }
+
+.admin-user-name {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-primary);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.admin-user-meta { font-size: 13px; color: var(--text-muted); }
+.admin-ban-info { font-size: 12px; color: var(--danger); }
+
+.badge-admin {
+  font-size: 10px; font-weight: 700; letter-spacing: 0.05em;
+  background: rgba(255,170,0,0.15); color: var(--warning);
+  padding: 2px 6px; border-radius: 4px;
+}
+
+.badge-verified-sm {
+  color: var(--verified); font-size: 14px; font-weight: 700;
+}
+
+.badge-scam-sm {
+  font-size: 10px; font-weight: 700;
+  background: rgba(255,68,68,0.15); color: var(--danger);
+  padding: 2px 6px; border-radius: 4px;
+}
+
+.admin-user-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.btn-verify {
+  background: rgba(0,212,255,0.1);
+  color: var(--cyan);
+  border: 1px solid rgba(0,212,255,0.3);
+}
+.btn-verify:hover { background: rgba(0,212,255,0.2); }
+
+.btn-ban {
+  background: rgba(255,170,0,0.1);
+  color: var(--warning);
+  border: 1px solid rgba(255,170,0,0.3);
+}
+.btn-ban:hover { background: rgba(255,170,0,0.2); }
+
+.ban-form {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 100%;
+  margin-top: 4px;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 10px;
+}
+
+.confirm-del {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.admin-loading, .admin-empty {
+  text-align: center;
+  padding: 40px;
+  color: var(--text-muted);
+}
+
+.admin-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  padding: 16px;
+  font-size: 14px;
+  color: var(--text-secondary);
+  border-top: 1px solid var(--border);
+}
+
+@media (max-width: 600px) {
+  .stats-grid { grid-template-columns: 1fr; }
+  .admin-users-header { flex-direction: column; align-items: stretch; }
+  .admin-search { max-width: 100%; }
+}

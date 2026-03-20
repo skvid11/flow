@@ -1,0 +1,49 @@
+.settings-page { max-width: 600px; display: flex; flex-direction: column; gap: 16px; }
+
+.settings-card { display: flex; flex-direction: column; gap: 14px; }
+
+.settings-section-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+}
+
+.banner-preview {
+  width: 100%;
+  height: 120px;
+  border-radius: var(--radius-md);
+  background: var(--bg-hover);
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px dashed var(--border);
+}
+.banner-placeholder { font-size: 14px; color: var(--text-muted); }
+
+.settings-avatar-row { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+
+.settings-actions-row { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+
+.settings-danger-card { border-color: rgba(255,68,68,0.2); }
+
+.delete-warning { font-size: 14px; color: var(--danger); line-height: 1.5; }
+
+.delete-confirm-form { display: flex; flex-direction: column; gap: 12px; }
+
+.username-input-wrap { position: relative; }
+.username-prefix {
+  position: absolute; left: 12px; top: 50%;
+  transform: translateY(-50%);
+  color: var(--text-muted); pointer-events: none; z-index: 1;
+}
+
+.username-hint { font-size: 12px; margin-top: 4px; display: block; }
+.username-hint.available { color: var(--success); }
+.username-hint.taken { color: var(--danger); }
+.username-hint.checking { color: var(--text-muted); }
+
+.form-group { display: flex; flex-direction: column; gap: 7px; }
+.form-group label { font-size: 13px; font-weight: 600; color: var(--text-secondary); }

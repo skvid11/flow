@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment — NEVER commit .env files
+.env
+**/.env
+!.env.example
+!**/.env.example
+
+# Build output
+build/
+dist/
+.next/
+
+# Uploads (user files — store separately, e.g. S3)
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Temp
+/tmp/
